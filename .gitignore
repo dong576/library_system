@@ -1,0 +1,20 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# 敏感配置（数据库密码）
+.env
+
+# 日志文件
+app.log
+
+# Python 虚拟环境（超大，千万别传）
+venv/
+__pycache__/
+*.pyc
+
+# IDE 配置
+.idea/
+.vscode/
+*.user
+
+# Qt 构建产物
+build-*/
+*.o
